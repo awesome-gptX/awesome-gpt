@@ -244,6 +244,7 @@ If you created or found any awesome resource about ChatGPT, Your contributions a
 - [ChatGPT Widescreen Mode](https://chatgptwidescreen.com) 🖥️ Add Widescreen + Fullscreen modes to ChatGPT for enhanced viewing
 - [ChatGPT Infinity](https://chatgptinfinity.com) ∞ Generate endless answers from all-knowing ChatGPT (in any language!)
 - [Co-Developer GPT engine](https://github.com/stoerr/CoDeveloperGPTengine) - provides local r/w file access from ChatGPT chat as GPT actions or ChatGPT plugin, incl. execution of configured actions on your own machine.
+- [Kleo](https://kleooai.com/connect/) - Connect Kleo to ChatGPT as a remote MCP app to make AI videos (Seedance 2.5, Kling 4.0, Wan 3.0), pictures, voiceovers and music from the chat; each generation shows its credit price first.
 
 ## Web applications
 
