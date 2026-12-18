@@ -270,6 +270,7 @@ If you created or found any awesome resource about ChatGPT, Your contributions a
 - [CreatorSkills](https://creatorskills.co) Marketplace of 30+ downloadable AI skills for content creators covering YouTube scripting, sponsorship analysis, and audience growth. Works with Claude and ChatGPT.
 - [Hellomatik](https://hellomatik.com) AI agent platform that turns company knowledge into agents for support, sales and booking across WhatsApp, email and web.
 - [GPT Image 2](https://gptimage2.asia/) - AI image generator and editor for marketing visuals.
+- [SpokesX](https://www.spokesx.com/) - AI spokesperson and prompt-based marketing video workspace with isolated brand spaces, reusable AIGC actors, Seedance / Veo / Nano Banana 2 models, upfront credit quotes, pre-publish review, and 7 free no-login browser video planning tools.
 
 - [GPTGeminiGrok.AI](https://trygrokai.asia/) - Browser-based workspace for GPT, Gemini, and Grok chat, image generation, and everyday productivity workflows.
 - [Eimu](https://eimu.art) - Online GPT Image 2 & Nano Banana Pro image generator, no API key or relay setup required
