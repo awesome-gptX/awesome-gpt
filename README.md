@@ -276,6 +276,7 @@ If you created or found any awesome resource about ChatGPT, Your contributions a
 - [Agent QA](https://github.com/vostride/agent-qa) - Source-available QA agent for natural-language web and mobile tests using OpenAI-compatible models, with persistent test memory, a dashboard, CLI, and MCP server.
 - [ENZO](https://github.com/theguysudo/ENZO) - Self-hosted, open-source AI workspace with chat, agents, and skills, running entirely on your own provider API keys (BYOK).
 - [Whizi](https://whizi.io) - One chat app for GPT, Claude, Gemini, Grok, DeepSeek and 280+ other models. Switch models mid-conversation, generate images and video, chat with PDFs. Web, iOS and Android.
+- [VideoTranslator.org](https://videotranslator.org/) - Browser-based AI video translator for 2-hour/2 GB videos across 31 languages, with bilingual subtitle editing, [AI video dubbing](https://videotranslator.org/ai-video-dubbing), a free [SRT/VTT/ASS subtitle translator](https://videotranslator.org/tools/srt-translator), and pay-as-you-go credits starting at $2.
 
 ## CLI tools
 
