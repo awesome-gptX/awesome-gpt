@@ -244,6 +244,7 @@ If you created or found any awesome resource about ChatGPT, Your contributions a
 - [ChatGPT Widescreen Mode](https://chatgptwidescreen.com) 🖥️ Add Widescreen + Fullscreen modes to ChatGPT for enhanced viewing
 - [ChatGPT Infinity](https://chatgptinfinity.com) ∞ Generate endless answers from all-knowing ChatGPT (in any language!)
 - [Co-Developer GPT engine](https://github.com/stoerr/CoDeveloperGPTengine) - provides local r/w file access from ChatGPT chat as GPT actions or ChatGPT plugin, incl. execution of configured actions on your own machine.
+- [AIL (AI Link)](https://github.com/ail-spec/ail) Open draft spec (v0.1) for links and QR codes that open ChatGPT, Claude, Gemini, Perplexity or Mistral with a prewritten message, with a JSON Schema, a TypeScript reference library and a compatibility table tested on iOS, Android and desktop.
 
 ## Web applications
 
