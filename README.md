@@ -53,6 +53,7 @@ If you created or found any awesome resource about ChatGPT, Your contributions a
 - [DEEPNIGHT AIForCause API](https://github.com/deepnight-ai/aiforcause)
 - [ModelBenchmark](https://modelbenchmark.io) - Specs, prices, benchmarks and lifecycle for 2,000+ AI models.
 - [The Aggregate](https://theaggregate.ai) - One daily LLM ranking fitted across public benchmark leaderboards, with standard errors and source-linked scores.
+- [storyboard to video ai](https://www.kavel.ai/video/storyboard-to-video-ai) - Kavel is a free AI video generator and AI image generator — 4K clips with sound, and images you can run without an account or a card, with a remote Streamable HTTP MCP server (`https://www.kavel.ai/api/mcp`).
 
 ## ChatGPT Integrated Projects 
 
