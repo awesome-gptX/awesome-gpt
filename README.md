@@ -114,6 +114,7 @@ If you created or found any awesome resource about ChatGPT, Your contributions a
 - [Kevoryn](https://kevoryn.com) - AI API relay — 66 models (GPT-5, Claude, Gemini, DeepSeek) unified under a single OpenAI-compatible API key.
 - [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) - Records a coding-agent session below the harness, then replays it offline with the network off or forks it from any step onto a different model. Ships an MCP server. Apache-2.0.
 - [Fusebox](https://fusebox.sifatsrk.workers.dev/) - Spend-ceiling alerts for OpenAI API users: emails you at 50%, 80%, and 100% of a monthly budget you set, so a retry loop or leaked key doesn't turn into a surprise bill.
+- [Scalekit](https://scalekit.com) - AI agent integration platform: 600+ connectors and 35,000+ tools that agents call as each user, with per-user OAuth handled by the platform; Python and Node.js SDKs plus a hosted MCP server.
 - [PlaceCall](https://voygr.tech/placecall/) - REST API (with an OpenAPI spec) and remote MCP server that let an AI agent place real outbound phone calls to US businesses (bookings, inquiries, quotes) and get back the outcome, transcript and recording. Paid per call outcome.
 ## Client-side tools
 
@@ -150,6 +151,8 @@ If you created or found any awesome resource about ChatGPT, Your contributions a
 - [ChatGPT Auto-Continue](https://chatgptautocontinue.com) ⏩ Automatically continue generating answers when ChatGPT responses get cut-off
 - [DockyAI](https://docky.ai/) ⏩ Docky AI is a powerful browser extension that allows you to have real-time conversations with multiple AI models through a sidebar. It supports simultaneous communication with multiple models and can assist you in reading web pages, writing, translating, and creating images
 - [ChatGPT Toolbox](https://chromewebstore.google.com/detail/chatgpt-toolbox/jlalnhjkfiogoeonamcnngdndjbneina) - All-in-one ChatGPT power user extension — full-text search history, folders, 300+ prompt library with chaining, bookmarks, DALL-E gallery, MP3 voice download, usage tracker, bulk export/delete/archive, and 40+ more features in 10 languages.
+- [AI Chat Folders](https://chromewebstore.google.com/detail/ai-chat-folders/heojnnoccgjlcllhgiijhncnmjccbihe) - Chrome extension for local folders, pins, stars, search, prompt library, and Markdown/TXT/PDF export on AI chat sites.
+
 
 ## Desktop Applications
 
@@ -273,6 +276,7 @@ If you created or found any awesome resource about ChatGPT, Your contributions a
 - [Eimu](https://eimu.art) - Online GPT Image 2 & Nano Banana Pro image generator, no API key or relay setup required
 - [Agent QA](https://github.com/vostride/agent-qa) - Source-available QA agent for natural-language web and mobile tests using OpenAI-compatible models, with persistent test memory, a dashboard, CLI, and MCP server.
 - [ENZO](https://github.com/theguysudo/ENZO) - Self-hosted, open-source AI workspace with chat, agents, and skills, running entirely on your own provider API keys (BYOK).
+- [Whizi](https://whizi.io) - One chat app for GPT, Claude, Gemini, Grok, DeepSeek and 280+ other models. Switch models mid-conversation, generate images and video, chat with PDFs. Web, iOS and Android.
 
 ## CLI tools
 
