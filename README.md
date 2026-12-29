@@ -53,6 +53,7 @@ If you created or found any awesome resource about ChatGPT, Your contributions a
 - [DEEPNIGHT AIForCause API](https://github.com/deepnight-ai/aiforcause)
 - [ModelBenchmark](https://modelbenchmark.io) - Specs, prices, benchmarks and lifecycle for 2,000+ AI models.
 - [The Aggregate](https://theaggregate.ai) - One daily LLM ranking fitted across public benchmark leaderboards, with standard errors and source-linked scores.
+- [Alook (ChatGPT Group Chat)](https://alook.ai/chatgpt-group-chat) - Open-source (Apache-2.0) team and community chat workspace where teammates collaborate with local Codex / ChatGPT, Claude Code, and OpenCode agents in shared rooms with zero per-seat fees.
 
 ## ChatGPT Integrated Projects 
 
