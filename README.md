@@ -53,6 +53,7 @@ If you created or found any awesome resource about ChatGPT, Your contributions a
 - [DEEPNIGHT AIForCause API](https://github.com/deepnight-ai/aiforcause)
 - [ModelBenchmark](https://modelbenchmark.io) - Specs, prices, benchmarks and lifecycle for 2,000+ AI models.
 - [The Aggregate](https://theaggregate.ai) - One daily LLM ranking fitted across public benchmark leaderboards, with standard errors and source-linked scores.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Open-access multilingual health knowledge base (15 languages), 5 `SKILL.md` clinical/nutrition agent skills, 41 browser-private calculators (37 callable via MCP/API), and zero-auth Remote MCP (informational only, CC BY 4.0).
 
 ## ChatGPT Integrated Projects 
 
