@@ -116,6 +116,7 @@ If you created or found any awesome resource about ChatGPT, Your contributions a
 - [Fusebox](https://fusebox.sifatsrk.workers.dev/) - Spend-ceiling alerts for OpenAI API users: emails you at 50%, 80%, and 100% of a monthly budget you set, so a retry loop or leaked key doesn't turn into a surprise bill.
 - [Scalekit](https://scalekit.com) - AI agent integration platform: 600+ connectors and 35,000+ tools that agents call as each user, with per-user OAuth handled by the platform; Python and Node.js SDKs plus a hosted MCP server.
 ## Client-side tools
+- [FreshRemoteRoles](https://freshremoteroles.com/developers/mcp): Search fully remote jobs from company career pages with MCP and read individual job descriptions.
 
 - [chatgpt.js](https://chatgpt.js.org) 🤖 A powerful client-side JavaScript library for ChatGPT
 
