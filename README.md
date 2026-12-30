@@ -277,6 +277,8 @@ If you created or found any awesome resource about ChatGPT, Your contributions a
 - [ENZO](https://github.com/theguysudo/ENZO) - Self-hosted, open-source AI workspace with chat, agents, and skills, running entirely on your own provider API keys (BYOK).
 - [Whizi](https://whizi.io) - One chat app for GPT, Claude, Gemini, Grok, DeepSeek and 280+ other models. Switch models mid-conversation, generate images and video, chat with PDFs. Web, iOS and Android.
 
+- [Seb AI](https://sebaioffical.lovable.app) - Free AI chat, no sign-up, free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1, API available, tools+reasoning supported, trained by Seb AI Inc
+
 ## CLI tools
 
 - [Jev Social](https://github.com/socai-io/jev-social) - Read-only social research agent where Jev chooses bounded operations, the local `socai CLI` drives signed-in Chrome on Instagram, TikTok, and LinkedIn, and source-linked evidence becomes a cited report.
