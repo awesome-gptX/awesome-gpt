@@ -52,6 +52,7 @@ If you created or found any awesome resource about ChatGPT, Your contributions a
 ## Free AI Resources
 - [DEEPNIGHT AIForCause API](https://github.com/deepnight-ai/aiforcause)
 - [ModelBenchmark](https://modelbenchmark.io) - Specs, prices, benchmarks and lifecycle for 2,000+ AI models.
+- [NoctHost GPU LLM Speed](https://nocthost.com/gpu-llm-speed) - Ollama GPU inference throughput benchmarks across consumer and data center GPUs, backed by a public JSON GPU pricing and benchmark API.
 - [The Aggregate](https://theaggregate.ai) - One daily LLM ranking fitted across public benchmark leaderboards, with standard errors and source-linked scores.
 
 ## ChatGPT Integrated Projects 
