@@ -276,6 +276,7 @@ If you created or found any awesome resource about ChatGPT, Your contributions a
 - [Agent QA](https://github.com/vostride/agent-qa) - Source-available QA agent for natural-language web and mobile tests using OpenAI-compatible models, with persistent test memory, a dashboard, CLI, and MCP server.
 - [ENZO](https://github.com/theguysudo/ENZO) - Self-hosted, open-source AI workspace with chat, agents, and skills, running entirely on your own provider API keys (BYOK).
 - [Whizi](https://whizi.io) - One chat app for GPT, Claude, Gemini, Grok, DeepSeek and 280+ other models. Switch models mid-conversation, generate images and video, chat with PDFs. Web, iOS and Android.
+- [ImagineYourBook](https://www.imagineyourbook.com/) - GPT-powered web app that plans and drafts full-length books, with series story bibles, Manuscript Rewrite, and EPUB, Word, or Markdown export.
 
 ## CLI tools
 
