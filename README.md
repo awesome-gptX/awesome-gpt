@@ -244,6 +244,7 @@ If you created or found any awesome resource about ChatGPT, Your contributions a
 - [ChatGPT Widescreen Mode](https://chatgptwidescreen.com) 🖥️ Add Widescreen + Fullscreen modes to ChatGPT for enhanced viewing
 - [ChatGPT Infinity](https://chatgptinfinity.com) ∞ Generate endless answers from all-knowing ChatGPT (in any language!)
 - [Co-Developer GPT engine](https://github.com/stoerr/CoDeveloperGPTengine) - provides local r/w file access from ChatGPT chat as GPT actions or ChatGPT plugin, incl. execution of configured actions on your own machine.
+- [HyperFrames](https://chatgpt.com/plugins/plugin_asdk_app_6b184ad072388191a80b7163f95c0b98) - Open-source (Apache 2.0) AI video framework with a ChatGPT plugin that makes and edits videos in the chat and returns an MP4. In beta.
 
 ## Web applications
 
